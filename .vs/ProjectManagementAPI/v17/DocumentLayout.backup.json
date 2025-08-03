@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\projects\\ProjectManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|d:\\projects\\projectmanagementapi\\projectmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|solutionrelative:projectmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|d:\\projects\\projectmanagementapi\\projectmanagementapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|solutionrelative:projectmanagementapi\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|d:\\projects\\projectmanagementapi\\projectmanagementapi\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|solutionrelative:projectmanagementapi\\controllers\\projectscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|d:\\projects\\projectmanagementapi\\projectmanagementapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|solutionrelative:projectmanagementapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|d:\\projects\\projectmanagementapi\\projectmanagementapi\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1172731-0797-49E8-8F22-27BD8D735314}|ProjectManagementAPI\\ProjectManagementAPI.csproj|solutionrelative:projectmanagementapi\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "ProjectManagementAPI\\Models\\Enums.cs",
+              "ToolTip": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Models\\Enums.cs",
+              "RelativeToolTip": "ProjectManagementAPI\\Models\\Enums.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:22:10.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementAPI\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "ProjectManagementAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:14:09.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementAPI\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "ProjectManagementAPI\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAewGEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:14:07.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectsController.cs",
+              "DocumentMoniker": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\ProjectsController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementAPI\\Controllers\\ProjectsController.cs",
+              "ToolTip": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\ProjectsController.cs",
+              "RelativeToolTip": "ProjectManagementAPI\\Controllers\\ProjectsController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAewDwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:14:05.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ProjectManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\projects\\ProjectManagementAPI\\ProjectManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ProjectManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAewDYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T08:13:57.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
